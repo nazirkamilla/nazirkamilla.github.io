@@ -82,3 +82,9 @@ a:focus-visible {
 .profiles a:not(:hover):not(:focus-visible) {
   text-decoration: none;
 }
+
+@media (max-width: 37.5rem) {
+  .profile-arrow {
+    display: none;
+  }
+}
