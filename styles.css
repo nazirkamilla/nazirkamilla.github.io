@@ -1,0 +1,84 @@
+:root {
+  color-scheme: light;
+  background: #fffcfb;
+  color: #403438;
+  font-family: Baskerville, "Baskerville Old Face", "Libre Baskerville", Georgia, serif;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 40.625rem;
+  margin-inline: auto;
+  padding: clamp(3rem, 10vw, 4.75rem) 8% 5rem;
+}
+
+h1 {
+  margin: 0 0 0.9375rem;
+  font-size: clamp(1.8125rem, 5.5vw, 2.6875rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.023em;
+  overflow-wrap: anywhere;
+}
+
+.role {
+  margin: 0;
+  color: #946574;
+  font-size: 1.1875rem;
+  font-style: italic;
+}
+
+.intro::after {
+  display: block;
+  width: 2.8125rem;
+  height: 1px;
+  margin-block: 1.75rem 2.0625rem;
+  background: #dec7cd;
+  content: "";
+}
+
+.bio {
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.bio p {
+  margin: 0;
+}
+
+.bio p + p {
+  margin-top: 1.4375rem;
+}
+
+a {
+  color: #946574;
+  text-decoration-color: #d2b3ba;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.profiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 2.3125rem;
+  padding-top: 1.375rem;
+  border-top: 1px solid #eddfdf;
+  line-height: 1.5;
+}
+
+.profiles a:not(:hover):not(:focus-visible) {
+  text-decoration: none;
+}
